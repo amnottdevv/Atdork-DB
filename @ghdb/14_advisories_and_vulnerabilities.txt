@@ -1,7 +1,7 @@
 filetype:php inurl:index.php inurl:"module=subjects" inurl:"func=*" (listpages| viewpage | listcat)
 intitle:"WordPress > * > Login form" inurl:"wp-login.php"
 inurl:technote inurl:main.cgi*filename=*
-intext:("UBB.threadsÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ 6.2"|"UBB.threadsÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ 6.3") intext:"You * not logged *" -site:ubbcentral.com
+intext:("UBB.threads™ 6.2"|"UBB.threads™ 6.3") intext:"You * not logged *" -site:ubbcentral.com
 inurl:/SiteChassisManager/
 inurl:"/cgi-bin/loadpage.cgi?user_id="
 powered.by.instaBoard.version.1.3
@@ -11,7 +11,7 @@ inurl:chitchat.php "choose graphic"
 intitle:guestbook inurl:guestbook "powered by Advanced guestbook 2.*" "Sign the Guestbook"
 "powered by Gallery v" "[slideshow]"|"images" inurl:gallery
 "Powered by GTChat 0.95"+"User Login"+"Remember my login information"
-intitle:"WEB//NEWS Personal Newsmanagement" intext:"Ãƒâ€šÃ‚Â© 2002-2004 by Christian Scheb - Stylemotion.de"+"Version 1.4 "+"Login"
+intitle:"WEB//NEWS Personal Newsmanagement" intext:"© 2002-2004 by Christian Scheb - Stylemotion.de"+"Version 1.4 "+"Login"
 "CosmoShop by Zaunz Publishing" inurl:"cgi-bin/cosmoshop/lshop.cgi" -johnny.ihackstuff.com -V8.10.106 -V8.10.100 -V.8.10.85 -V8.10.108 -V8.11*
 "Powered by Woltlab Burning Board" -"2.3.3" -"v2.3.3" -"v2.3.2" -"2.3.2"
 inurl:course/category.php | inurl:course/info.php | inurl:iplookup/ipatlas/plot.php
@@ -34,10 +34,10 @@ intitle:"4images - Image Gallery Management System" and intext:"Powered by 4imag
 "powered by sblog" +"version 0.7"
 "Thank You for using WPCeasy"
 "Powered by Loudblog"
-intitle:"b2evo installer" intext:"Installer fÃƒÆ’Ã‚Â¼r Version"
+intitle:"b2evo installer" intext:"Installer für Version"
 "This website engine code is copyright" "2005 by Clever Copy" -inurl:demo
 "powered by runcms" -runcms.com -runcms.org
-("This DragonflyÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ installation was" | "Thanks for downloading Dragonfly") -inurl:demo -inurl:cpgnuke.com
+("This Dragonfly™ installation was" | "Thanks for downloading Dragonfly") -inurl:demo -inurl:cpgnuke.com
 inurl:docmgr | intitle:"DocMGR" "enter your Username and"|"und Passwort bitte"|"saisir votre nom"|"su nombre de usuario" -ext:pdf -inurl:"download.php
 (intitle:"Flyspray setup"|"powered by flyspray 0.9.7") -flyspray.rocks.cc
 intext:"LinPHA Version" intext:"Have fun"
@@ -67,7 +67,7 @@ intitle:"XOOPS Site" intitle:"Just Use it!" | "powered by xoops (2.0)|(2.0.....)
 "powered by xmb"
 "Powered by Vsns Lemon" intitle:"Vsns Lemon"
 inurl:"sbw2Behoerden.php"
-This page was produced using SAM Broadcaster. Â© Copyright Spacial Audio Solutions, LLC 1999 - 2004.
+This page was produced using SAM Broadcaster. © Copyright Spacial Audio Solutions, LLC 1999 - 2004.
 allinurl: id "com_jooget"
 inurl:comment.asp intext:Your e-mail address will be used to send you voting and comment activity. Inclusion of your address is optional but Battle Blog cannot notify you of these activities unless you supply an accurate e-mail.
 inurl:com_img
@@ -75,7 +75,7 @@ inurl:"toplist.php" "powered by phpbb"
 "Designed and Developed by Debliteck Ltd"
 intext:"Powered By : Yamamah Version 1.00"
 inurl:"whoiscart/admin/hostinginterfaces/"
-"Powered by nzFotolog v0.4.1 Â© 2005-2006 Ricardo Amaral"
+"Powered by nzFotolog v0.4.1 © 2005-2006 Ricardo Amaral"
 "SQuery 4.5" |"SQuery 4.0" |"SQuery 3.9" | inurl:"modules.php?name=SQuery"
 "Upload unique IP List:" AND "The Ultimate Fake Hit Generator - BOOST YOUR ALEXA RANK"
 inurl:"ir/addlink.php?id=" OR inurl:"addlink.php?id="
@@ -84,7 +84,7 @@ intext:"powered by Milonic" inurl:viewnews.php?id=
 "mirco blogging"
 "Sitedesign by: Dieleman www.dieleman.nl - Copyright © 2010"
 "intext:Warning: passthru()" "inurl:view=help"
-PHPGÃ©nÃ©alogie fonctionne sur un serveur PHP
+PHPGénéalogie fonctionne sur un serveur PHP
 inurl:"char.php?id=" OR intitle:Minimanager for trinity server
 inurl:"product_desc.php?id=" Powered by Zeeways.com
 "Transloader by Somik.org" OR "Transloader by" OR "Transloder"
@@ -94,33 +94,33 @@ intext: "Site developed & mantained by Woodall Creative Group"
 "Web Group Communication Center beta 0.5.6" OR "Web Group Communication Center beta 0.5.5"
 inurl:"picture.php?cat=" "Powered by PhpWebGallery 1.3.4"
 "Powered by Glossword 1.8.11" OR "Powered by Glossword 1.8.6"
-Maian Events v2.0 Copyright Â© 2005-2008 Maian Script World. All Rights Reserved
+Maian Events v2.0 Copyright © 2005-2008 Maian Script World. All Rights Reserved
 inurl:categoria.php?ID= comune
-"Web site engine's code is copyright Â© 2001-2007 ATutorÂ®"
-CrÃ©Ã© par Narfight, ClanLite V2.2006.05.20 Â© 2000-2005
+"Web site engine's code is copyright © 2001-2007 ATutor®"
+Créé par Narfight, ClanLite V2.2006.05.20 © 2000-2005
 "Powered by Atomic Photo Album" inurl:"photo.php?apa_album_ID="
 "100% | 50% | 25%" "Back to gallery" inurl:"show.php?imageid="
 Powered by DUdforum 3.0 inurl:/forums.asp?iFor=
 allinurl: galid "index.php?p=gallerypic"
 "Powered by yappa-ng 2.3.1" AND "Powered by yappa-ng 2.3.1"
-"ActualAnalyzer Lite (free) 2.78"+"Copyright Â© 2006 ActualScripts"
+"ActualAnalyzer Lite (free) 2.78"+"Copyright © 2006 ActualScripts"
 inurl:com_forum
 "Copyright (c) 2004-2006 by Simple PHP Guestbook"
 inurl:"browse.php?folder=" Powered by GeneShop 5
 inurl:/modules/Partenaires/clic.php?id=
 "powered by DBHcms"
 intext:"sitio web diseñado por www.toronja.com.pe"
-Maian Gallery v2.0 Copyright Â© 2006-2008 Maian Script World. All Rights Reserved.
+Maian Gallery v2.0 Copyright © 2006-2008 Maian Script World. All Rights Reserved.
 allintext:" If you would like to contact us, our email address is" traffic
 powered by apt-webservice ;apt-webshop-system v3.0
-Maian Music v1.0. Copyright Â© 2007-2008 Maian Script World. All Rights Reserved.
+Maian Music v1.0. Copyright © 2007-2008 Maian Script World. All Rights Reserved.
 "Help desk software by United Web Coders rev. 3.0.640"
 "Software PBLang 4.66z" AND "Software PBLang 4.60" OR "Software PBLang"
 intext:"Web design by goffgrafix.com"
 "Welcome to Exponent CMS" | "my new exponent site" inurl:articlemodule
 "Powered by Drumbeat" inurl:index02.php
 "Designed & Developed by N.E.T E-Commerce Group. All Rights Reserved."
-"Powered by SocketMail Lite version 2.2.8. Copyright Â© 2002-2006"
+"Powered by SocketMail Lite version 2.2.8. Copyright © 2002-2006"
 Powered by WHMCompleteSolution - OR inurl:WHMCS OR announcements.php
 inurl:inc_catalogmanager.asp
 allinurl: "pollBooth.php?op=results"pollID
@@ -133,7 +133,7 @@ inurl:"index.php?option=com_jequoteform"
 "Software Categories" "Featured Resources" "Search"
 "Website Powered By Creative SplashWorks - SplashSite"
 inurl:"index.php?com_remository"
-Â© 2007 by Lama Software - Accomm Solutions GmbH & Co. KG
+© 2007 by Lama Software - Accomm Solutions GmbH & Co. KG
 inurl:"index.php?option=com_portfolio"
 Powered by Article DashBoard
 inurl:post.php?Category=Garage
@@ -170,14 +170,14 @@ Help Desk Software by Kayako SupportSuite v3.70.02
 "powered by dataface" "powered by xataface"
 inurl:"weblink_cat_list.php?bcat_id="
 allinurl:"/lildbi/"
-"Copyrights Â© 2005 Belgische Federale Overheidsdiensten"
+"Copyrights © 2005 Belgische Federale Overheidsdiensten"
 JBC explorer [ by Psykokwak & XaV ]
 "powered by Blue Dove Web Design"
 "Powered by Fantastic News v2.1.2" or "Powered by Fantastic News v2.1.3"
 inurl:treplies.asp?message= intitle:ASP Talk
 "MidiCart PHP Database Management"
 [ Web Wiz Forums® version 9.64 [Free Express Edition] ]
-Copyright 2006 Â© Flax Article Manager v1.1
+Copyright 2006 © Flax Article Manager v1.1
 allinurl:readmore.php?news_id
 "Powered by Elgg, the leading open source social networking platform"
 inurl:/index.php?option=com_yellowpages
@@ -185,7 +185,7 @@ inurl:/index.php?option=com_yellowpages
 This FAQ is powered by CascadianFAQ
 "site powered by intuitive-websites.com"
 Copyright © 2010 ASP SiteWare. All rights reserved.
-intext:"RPG Inferno is not available to guests" or intext:"Battle Ground Â· Clans Â· Store Â· Jobs Â· Auction Â· Spells Shop Â· Statistics Â· Member List"
+intext:"RPG Inferno is not available to guests" or intext:"Battle Ground · Clans · Store · Jobs · Auction · Spells Shop · Statistics · Member List"
 inurl:com_jstore
 APBoard 2.1.0 © 2003-2010 APP - Another PHP Program
 allintext:"Browse our directory of our members top sites or create your own for free!"
@@ -224,7 +224,7 @@ Copyright 2008 Free Image & File Hosting
 "PHP Gallery © 2010 PHP Weby hostgator coupon"
 "Send amazing greetings to your friends and relative!"
 "PHP Gallery © 2010 PHP Weby hostgator coupon"
-Copyright Â© 2007 Agares Media. Powered by AMCMS3.
+Copyright © 2007 Agares Media. Powered by AMCMS3.
 inurl:"lista_articulos.php?id_categoria="
 "PHPWebAdmin for hMailServer" intitle:PHPWebAdmin -site:hmailserver.com
 Copyright 2010 My Hosting. All rights reserved
@@ -244,8 +244,8 @@ Power by donghungx. Copyright © 2008 AttMp3.com. All rights reserved.
 "Powered by osCMax v2.0" , "Copyright @" "RahnemaCo.com"
 intext:"Free Ecommerce Shopping Cart Software by ViArt" +"Your shopping cart is empty!" + "Products Search" +"Advanced Search" + "All Categories"
 "powered by WonderEdit Pro"
-"PHP Link Portal v1.95.1 Â© Big Resources, Inc."
-[ Copyright 2005-2006 phpDirectorySourceâ„¢, all rights reserved ]
+"PHP Link Portal v1.95.1 © Big Resources, Inc."
+[ Copyright 2005-2006 phpDirectorySource™, all rights reserved ]
 "index.php?option=com_sef" / "com_sef"
 inurl:.asp? Powered by Comersus ASP Shopping Cart
 "Powered by: Yes Solutions"
@@ -311,7 +311,7 @@ www.stwc-counter.de
 Powered by CMScout (c)2005 CMScout Group
 Powered by Comersus v6 Shopping Cart
 "Powered by MobPartner" inurl:"chat.php"
-[ Content Copyright Â© 2007 RadNics Gold ]
+[ Content Copyright © 2007 RadNics Gold ]
 "index.php?option=com_news_portal" or "Powered by iJoomla News Portal"
 inurl:"/modules/friendfinder/"
 allinurl:forum_answer.php?que_id=
@@ -348,11 +348,11 @@ allinurl:"shop.htm?shopMGID="
 inurl:pmwiki.php +"Page last modified on" | PmWikiPhilosophy
 "Powered by UPB"
 "Powered by Claroline" -demo
-"Galerie 3.2 Â© 2004 by progressive"
+"Galerie 3.2 © 2004 by progressive"
 "Powered By Pligg" + "Legal: License and Source"
 "toendaCMS is Free Software released under the GNU/GPL License." | "powered by toendaCMS" -inurl:demo
 "Powered by cpCommerce"
-"propulsÃ© par JBlog"
+"propulsé par JBlog"
 "Help * Contact * Imprint * Sitemap" | "powered by papoo" | "powered by cms papoo"
 "Help * Contact * Imprint * Sitemap" | "powered by papoo" | "powered by cms papoo"
 "100% | 50% | 25%" "Back to gallery" inurl:"show.php?imageid="
@@ -461,7 +461,7 @@ inurl:"messageboard/Forum.asp?"
 "2003 DUware All Rights Reserved"
 "This page has been automatically generated by Plesk Server Administrator"
 inurl:ttt-webmaster.php
-"Copyright Ãƒâ€šÃ‚Â© 2002 Agustin Dondo Scripts"
+"Copyright © 2002 Agustin Dondo Scripts"
 "Powered by CubeCart"
 "Ideal BB Version: 0.1" -idealbb.com
 "Powered by YaPig V0.92b"
@@ -477,7 +477,7 @@ inurl:wiki/MediaWiki
 "inurl:/site/articles.asp?idcategory="
 "Enter ip" inurl:"php-ping.php"
 intitle:welcome.to.horde
-"BlackBoard 1.5.1-f | Ãƒâ€šÃ‚Â© 2003-4 by Yves Goergen"
+"BlackBoard 1.5.1-f | © 2003-4 by Yves Goergen"
 inurl:"forumdisplay.php" +"Powered by: vBulletin Version 3.0.0..4"
 "running: Nucleus v3.1" -.nucleuscms.org -demo
 "driven by: ASP Message Board"
@@ -505,12 +505,12 @@ filetype:php intitle:"paNews v2.0b4"
 intext:"Powered by phpBB 2.0.13" inurl:"cal_view_month.php"|inurl:"downloads.php"
 intitle:"osTicket :: Support Ticket System"
 inurl:sphpblog intext:"Powered by Simple PHP Blog 0.4.0"
-intitle:"PowerDownload" ("PowerDownload v3.0.2 Ãƒâ€šÃ‚Â©" | "PowerDownload v3.0.3 Ãƒâ€šÃ‚Â©" ) -site:powerscripts.org
+intitle:"PowerDownload" ("PowerDownload v3.0.2 ©" | "PowerDownload v3.0.3 ©" ) -site:powerscripts.org
 "portailphp v1.3" inurl:"index.php?affiche" inurl:"PortailPHP" -site:safari-msi.com
 intext:"Powered by flatnuke-2.5.3" +"Get RSS News" -demo
 intext:"Powered By: Snitz Forums 2000 Version 3.4.00..03"
 inurl:"/login.asp?folder=" "Powered by: i-Gallery 3.3"
-intext:"Calendar Program Ãƒâ€šÃ‚Â© Copyright 1999 Matt Kruse" "Add an event"
+intext:"Calendar Program © Copyright 1999 Matt Kruse" "Add an event"
 "powered by PhpBB 2.0.15" -site:phpbb.com
 inurl:index.php fees shop link.codes merchantAccount
 intitle:"blog torrent upload"
@@ -526,21 +526,21 @@ intitle:guestbook inurl:guestbook "powered by Adva
 "Powered by and copyright class-1" 0.24.4
 "Powered by AzDg" (2.1.3 | 2.1.2 | 2.1.1)
 "Powered by: Land Down Under 800" | "Powered by: Land Down Under 801" - www.neocrome.net
-"Copyright 2004 Ãƒâ€šÃ‚Â© Digital Scribe v.1.4"
+"Copyright 2004 © Digital Scribe v.1.4"
 "Powered by PHP Advanced Transfer Manager v1.30"
 "Powered by CuteNews"
 "Mimicboard2 086"+"2000 Nobutaka Makino"+"password"+"message" inurl:page=1
 "Maintained with Subscribe Me 2.044.09p"+"Professional" inurl:"s.pl"
 "Powered by autolinks pro 2.1" inurl:register.php
 intitle:"PHP TopSites FREE Remote Admin"
-Powered by PHP-Fusion v6.00.109 Ãƒâ€šÃ‚Â© 2003-2005. -php-fusion.co.uk
+Powered by PHP-Fusion v6.00.109 © 2003-2005. -php-fusion.co.uk
 "Powered By: lucidCMS 1.0.11"
 "News generated by Utopia News Pro" | "Powered By: Utopia News Pro"
 intitle:Mantis "Welcome to the bugtracker" "0.15 | 0.16 | 0.17 | 0.18"
 "Cyphor (Release:" -www.cynox.ch
 "Welcome to the versatileBulletinBoard" | "Powered by versatileBulletinBoard"
 inurl:"wfdownloads/viewcat.php?list="
-"powered by GuppY v4"|"Site crÃƒÆ’Ã‚Â©ÃƒÆ’Ã‚Â© avec GuppY v4"
+"powered by GuppY v4"|"Site créé avec GuppY v4"
 "2005 SugarCRM Inc. All Rights Reserved" "Powered By SugarCRM"
 "Powered By phpCOIN 1.2.2"
 intext:"Powered by SimpleBBS v1.1"*
@@ -614,13 +614,13 @@ inurl:cfaq/index.php?catid=
 inurl: modifyform.html?code=
 allinurl: com_ricette
 out.php?linkid=1
-" ActiveKB v1.5 Copyright Â©"
+" ActiveKB v1.5 Copyright ©"
 allinurl:"com_garyscookbook"
 inurl:"index.php?conteudo="
 inurl:"section.php?name=singers"
 inurl:cat1.php?catID= "Spaceacre"
 "Powered by FubarForum v1.6"
-intext:Â©2003-2008 RC v3.1 Developed by: GA Soft
+intext:©2003-2008 RC v3.1 Developed by: GA Soft
 details.php?p_id=
 allinurl:"modules/photo/viewcat.php?id"
 powered by 35mm Slide Gallery
@@ -688,7 +688,7 @@ inurl:"com_clan"
 allinurl: com_paxxgallery "userid"
 inurl:"index2.php?option=rss" OR "powered By Limbo CMS"
 "Powered by ezContents Version 1.4.5"
-powered by CMSbright Â© websens
+powered by CMSbright © websens
 allinurl: com_quiz"tid"
 inurl:"com_biographies"
 inurl"com_gurujibook"
@@ -707,7 +707,7 @@ Supernews 2.6
 "powered by ezUserManager"
 Powered by: PreProjects
 allintitle: "MCgallery 0.5b"
-TRUC 0.11.0 :: Â© 2006 by ASDIS :
+TRUC 0.11.0 :: © 2006 by ASDIS :
 contact_frm.php
 Powered by Natterchat v1.12
 "Instant Free File Uploader"
@@ -733,7 +733,7 @@ inurl:"select_file2.php"
 inurl:"/squirrelcart/" -squirrelcart.com
 Engine powered by easyLink V1.1.0.
 allintext: "This site is powered by IndexScript"
-Â©2005 Ocean12 Technologies. All rights reserved
+©2005 Ocean12 Technologies. All rights reserved
 "powered by PassWiki"
 "software 2004-2005 by randshop"
 "powered by phpEmployment"
@@ -772,7 +772,7 @@ allinurl: "com_glossary"
 inurl:buyer/about_us.php?BuyerID
 Maintained with the Ocean12 Calendar Manager Gold v2.04
 pagerank-0-topliste.html OR pagerank-0-tipp.html
-Copyright Â© 2007 BrowserCRM Ltd
+Copyright © 2007 BrowserCRM Ltd
 Powered by UCenter inurl:shop.php?ac=view
 "Sinapis by scripter.ch"
 "Powered by BosClassifieds Classified Ads System"
@@ -917,7 +917,7 @@ Powered By DataLife Engine
 "© Sabdrimer CMS"
 AlstraSoft Web "ESE"
 Powered by Maian Cart v1.1
-Thyme 1. Â© 2006 eXtrovert Software LLC. All rights reserved
+Thyme 1. © 2006 eXtrovert Software LLC. All rights reserved
 eXV2 MyAnnonces
 "BlogMe PHP created by Gamma Scripts"
 inurl:"/go/_files/?file="
@@ -937,7 +937,7 @@ intext:Powered by MX-System 2.7.3
 intext:"Powered by Arcade Builder"
 inurl:"index.php?id_menu="
 Powered By Coppermine Photo Gallery v1.2.2b /Powered By Coppermine
-Â© 2005-2006 Powered by eSyndiCat Directory Software
+© 2005-2006 Powered by eSyndiCat Directory Software
 "powered by Nabernet"
 "Powered by VS PANEL 7.5.5"
 "powered by easytrade"
@@ -1003,7 +1003,7 @@ Coded By WebLOADER
 inurl:"com_jjgallery
 intext:"jPORTAL 2" inurl:"mailer.php"
 inurl:CuteSoft_Client/CuteEditor
-ActionnÃƒÂ©e par smartblog
+Actionnée par smartblog
 inurl:tr.php?id=
 inurl:tr.php?id=
 allintext:"Browse Blogs by Category"
@@ -1082,7 +1082,7 @@ inurl:"/index.php?m=" "PHPRecipeBook 2.39"
 "Powered by SoftbizScripts" "ALL JOBS"
 inurl:com_jabode
 inurl:"nabopoll/"
-"Powered by CMScout Â©2005 CMScout Group"
+"Powered by CMScout ©2005 CMScout Group"
 inurl:test.php Powered by TalkBack
 "Powered by Ovidentia"
 team5 studio all rights reserved site:cn
@@ -1096,7 +1096,7 @@ allinurl :"modules/recipe"
 "Powered By Gravity Board X v2.0 BETA"
 inurl:com_flippingbook
 "Powered by vlBook 1.21"
-Copyright Â© Rotator 2008
+Copyright © Rotator 2008
 inurl:tr.php?id= Reminder Service
 "Jevonweb Guestbook"
 inurl:inc_contactusmanager.asp
@@ -1124,7 +1124,7 @@ Maintained with the Ocean12 Contact Manager Pro v1.02
 buyers_subcategories.php?IndustryID=
 "Powered by Minerva"
 inurl:"izle.asp?oyun="
-Copyright Â© Viral Marketing 2008
+Copyright © Viral Marketing 2008
 inurl:"IDFM=" "form.php"
 inurl:inc_newsmanager.asp
 Powered by Arctic v2.0.0
@@ -1247,7 +1247,7 @@ inurl:"classifide_ad.php"
 inurl:/jobsearchengine/
 allinurl:"com_n-gallery"
 inurl:com_pinboard
-"Â© 2005-2006 Powered by eSyndiCat Link Exchange Script"
+"© 2005-2006 Powered by eSyndiCat Link Exchange Script"
 cat_sell.php?cid= or selloffers.php?cid=
 "Powered By Azadi Network"
 "Powered by i-pos Storefront"
@@ -1309,7 +1309,7 @@ inurl:"com_youtube"
 inurl:"index.php?serverid="
 inurl:"com_photoblog"
 inurl:indexmess.php
-Powered by phpFaber URLInn. Copyright Â© 2004-2006 phpFaber
+Powered by phpFaber URLInn. Copyright © 2004-2006 phpFaber
 inurl:com_joomradio
 inurl:com_jnewsletter
 inurl:inc_classifiedlistingsmanager.asp
@@ -1425,7 +1425,7 @@ inurl:option=com_education_classes
 allinurl:"lyrics_menu/lyrics_song.php?l_id="
 infusions/recept/recept.php?
 "Powered By diskos"
-Copyright 2006 Â© Flax Article Manager v1.1
+Copyright 2006 © Flax Article Manager v1.1
 Powered by PHP Image Gallery
 Powered By Pligg | Legal: License and Source
 inurl:/_blogadata/
@@ -1538,9 +1538,9 @@ Powered by EasySiteNetwork
 inurl:"main_forum.php?cat="
 "eCommerce Engine © 2006 xt:Commerce Shopsoftware"
 intitle:"Powered by Open Bulletin Board"
-"My Photo v1.46.4 Â© Big Resources"
+"My Photo v1.46.4 © Big Resources"
 Powered by Fantastic News v2.1.4
-Platform Dokeos 1.8.4 Â© 2007
+Platform Dokeos 1.8.4 © 2007
 "Powered by iScripts SocialWare"
 Powered By eLitius 1.0
 inurl:"com_artlinks"

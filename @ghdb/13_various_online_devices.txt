@@ -26,7 +26,7 @@ intitle:"EpsonNet WebAssist Rev"
 intitle:"Brother" intext:"View Configuration" intext:"Brother Industries, Ltd."
 intitle:"switch login" "IBM Fast Ethernet Desktop"
 intitle:Linksys site:ourlinksys.com
-intext:"Please enter correct password for Administrator Access. Thank you" "Copyright Ãƒâ€šÃ‚Â© 2003 SMC Networks, Inc. All rights reserved."
+intext:"Please enter correct password for Administrator Access. Thank you" "Copyright © 2003 SMC Networks, Inc. All rights reserved."
 inurl:camctrl.cgi
 intitle:"active webcam page"
 intitle:HomeSeer.Web.Control | Home.Status.Events.Log
@@ -179,9 +179,9 @@ intitle:"WJ-NT104 Main Page"
 intitle:"Live View / - AXIS"
 intitle:"BorderManager Information alert"
 "Phaser 6250" "Printer Neighborhood" "XEROX CORPORATION"
-"PhaserÃƒâ€šÃ‚Â® 740 Color Printer" "printer named: "
-"Phaser 8200" "Ãƒâ€šÃ‚Â© Xerox" "refresh" " Email Alerts"
-"PhaserÃƒâ€šÃ‚Â® 840 Color Printer" "Current Status" "printer named:"
+"Phaser® 740 Color Printer" "printer named: "
+"Phaser 8200" "© Xerox" "refresh" " Email Alerts"
+"Phaser® 840 Color Printer" "Current Status" "printer named:"
 intitle:liveapplet inurl:LvAppl
 intext:centreware inurl:status
 intitle:"dreambox web"

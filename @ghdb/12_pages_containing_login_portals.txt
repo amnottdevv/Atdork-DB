@@ -194,7 +194,7 @@ intitle:"teamspeak server-administration
 inurl:cgi-bin/ultimatebb.cgi?ubb=login
 "powered by CuteNews" "2003..2005 CutePHP"
 Novell NetWare intext:"netware management portal version"
-Login ("Powered by Jetbox One CMS ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢" | "Powered by Jetstream Ãƒâ€šÃ‚Â© *")
+Login ("Powered by Jetbox One CMS ™" | "Powered by Jetstream © *")
 intitle:Login * Webmailer
 inurl:"gs/adminlogin.aspx"
 "4images Administration Control Panel"
@@ -256,7 +256,7 @@ allinurl:wps/portal/ login
 "Powered by UebiMiau" -site:sourceforge.net
 intitle:"VMware Management Interface:" inurl:"vmware/en/"
 inurl:bin.welcome.sh | inurl:bin.welcome.bat | intitle:eHealth.5.0
-intitle:endymion.sakÃƒÆ’Ã‚Â©.mail.login.page | inurl:sake.servlet
+intitle:endymion.saké.mail.login.page | inurl:sake.servlet
 intitle:ilohamail "Powered by IlohaMail"
 intitle:"Zope Help System" inurl:HelpSys
 intitle:"SFXAdmin - sfx_global" | intitle:"SFXAdmin - sfx_local" | intitle:"SFXAdmin - sfx_test"

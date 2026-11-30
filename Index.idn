@@ -1,5 +1,5 @@
 # Atdork-DB index v1
-# generated: 2026-11-23T11:51:18Z
+# generated: 2026-11-30T12:58:56Z
 # entries: 130
 # total-dorks: 994603
 @admin/adminpanel-dorks.txt|a7496acb4e22b459eb8a869fa95d3904a19484d9a1778043be291be741b82f02|8524|447|Adminpanel Dorks
@@ -59,7 +59,7 @@
 @gaming/fortnite.txt|8228886815cbb400c8d223b64f5cba698fe4d55bbc015374274b6e71fc079a8a|91941|2829|Fortnite
 @gaming/fortnite2.txt|3c1c8fbaf2aa39aab9915cb5c34df02df274d56dd72ae9e1b05b3596ec9628b2|445336|10000|Fortnite2
 @gaming/minecraft.txt|d153b29a3c1bdf2d80649a456f4730121aed3add0152aeaf74fd70a69ac1dfb1|16541|500|Minecraft
-@ghdb/01_footholds.txt|0527ba2b1a26743ff76c891e1c62ebe5c56d53e94c7af93cd25ca1c107f71694|5460|121|01 Footholds
+@ghdb/01_footholds.txt|59b085cad80a35ab838cfca7c90b59bb0b9abbc31c248586d417007d38485506|5431|121|01 Footholds
 @ghdb/02_files_containing_usernames.txt|68f9ed175d4cd3d1858be9f7c2b4ce143b42fe16e490ec583cd07cc81c45b051|2055|47|02 Files Containing Usernames
 @ghdb/03_sensitive_directories.txt|b350fdc4d9780a148c8c822c30f8ba9b5357bdad973aefcc1411ec287aa0cd05|16711|450|03 Sensitive Directories
 @ghdb/04_web_server_detection.txt|0cac6c0211fd6c3c71bf5c508ee272fdb05f99c87ee2b44c5f22f502433dbc31|8965|205|04 Web Server Detection
@@ -70,9 +70,9 @@
 @ghdb/09_files_containing_passwords.txt|e3af579dc155926236dc6f0bbde6ff998a27d545cada146c6b04c0a11695ad54|18320|401|09 Files Containing Passwords
 @ghdb/10_sensitive_online_shopping_info.txt|370328e3723ce26e9d7f77d78e07ef63a81403f8ed64d787fd906c4dcbd54d04|590|15|10 Sensitive Online Shopping Info
 @ghdb/11_network_or_vulnerability_data.txt|cee30e09e3b5d554b66f4aa901b220c3296d3b6d92a7feaad47ee0af0e81a751|5631|108|11 Network Or Vulnerability Data
-@ghdb/12_pages_containing_login_portals.txt|a01d7197638f50a6aac548bc8133077d85255c51304f3ca36d1018fd6f991c82|64044|1549|12 Pages Containing Login Portals
-@ghdb/13_various_online_devices.txt|e2430f20c222c3c99660cc0c6f41cbc68fc97c984be16c44b6dc0cdf1079405a|33674|743|13 Various Online Devices
-@ghdb/14_advisories_and_vulnerabilities.txt|250ecff921724e985841159c6d5f219801a407aeb1144432ab6f6c6de6043288|79460|2219|14 Advisories And Vulnerabilities
+@ghdb/12_pages_containing_login_portals.txt|c7b92911bfdccb34bda560ad4e4fee658c5b527a77f94fbc872f497788037879|63981|1549|12 Pages Containing Login Portals
+@ghdb/13_various_online_devices.txt|642d101911b907975e59914b8fe30bbe85c418623da80f96d4c07db33354d5fd|33602|743|13 Various Online Devices
+@ghdb/14_advisories_and_vulnerabilities.txt|eaf5d4c4807bc8768f9601f6ac8f6b02f8bae9a38d7b928a95e7bd13f880686c|79081|2219|14 Advisories And Vulnerabilities
 @ghdb/ghdb-snapshot-dorkingdb.txt|89508f912e15b9aa9c9a343d248a938503755ecaa495f3fd042f40584c112ded|2236|36|GHDB Snapshot Dorkingdb
 @github/git-dorks.txt|add9d82e8800829fae1cf466d175686013d1af5f8984f6b9ae513935e3072cb6|8848|513|Git Dorks
 @github/git-files-dorks.txt|7e93435e5bf73b3f997b6da6b13d1817742a0b4335c6308b36fc2b386b4b9473|348|11|Git Files Dorks
