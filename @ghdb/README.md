@@ -1,6 +1,6 @@
 # GHDB Dork Database
 
-Last updated: **2026-11-30 12:58 UTC**
+Last updated: **2026-12-07 12:44 UTC**
 
 Total dorks: **7944**
 
